@@ -38,7 +38,6 @@ Pan-African University
 Kogi State University
 
 - B.Sc. (Hons) Political Science
-- Second Class Upper Division.
 
 ---
 
